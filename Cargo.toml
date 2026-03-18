@@ -1,0 +1,13 @@
+[package]
+name = "entv"
+version = "0.1.0"
+edition = "2024"
+description = "The EcoWestern eNative CLI"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ecowestern/entv"
+readme = "README.md"
+keywords = ["gui", "cli", "framework", "enative", "swayfx"]
+categories = ["command-line-utilities", "gui"]
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
